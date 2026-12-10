@@ -17,7 +17,10 @@
                     
                 </div>
             </form> --}}
-            
+            <div class="nav-end d-flex justify-content-end align-items-center pe-3" >
+                @yield('nav-end')
+            </div>
+
             @include('t-components::layouts.common.social')
 
             <div id="menu-opener">

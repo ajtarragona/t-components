@@ -18,14 +18,13 @@
 		display:none;
 	}
         
-
     
-    a{
-        color: #fff;
-        &:hover{
-            color: #efefef;
-        }
-    }
+    // a{
+    //     color: #fff;
+    //     &:hover{
+    //         color: #efefef;
+    //     }
+    // }
     .display-4{
         font-size: 2.2rem;
         white-space: nowrap;
@@ -55,6 +54,10 @@
             border-color: transparent;
 
         }
+    }
+
+    .user-dropdown-btn, .lang-dropdown-btn{
+        color:#fff !important;
     }
     .select-translate-button::after {
         content: "W";
